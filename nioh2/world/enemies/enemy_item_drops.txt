@@ -983,20 +983,21 @@ Katagiri Katsumoto (Seven Spears #1) (spear)
 
 Fukushima Masanori (Seven Spears #2) (spear)
     - Smithing Text: Hinomotogo (spear)
-    - Smithing Text: Ichi-no-Tani Kabuto (helmet)
+    - Smithing Text: Ichi-no-Tani Helmet
     ----------
     - Hinomotogo (spear)
     - Ichi-no-Tani Kabuto (helmet)
 
 Kasuya Takenori (Seven Spears #3) (spear)
-    - Smithing Text: Tarobo Kanemitsu & Rapier (dual swords)
-    - Smithing Text: Mount Fuji Helmet
+    -
     ----------
     - Uchiko Powder
 
 Kato Yoshiaki (Seven Spears #4) (dual swords)
-    -
+    - Smithing Text: Tarobo Kanemitsu & Rapier (dual swords)
+    - Smithing Text: Mount Fuji Helmet
     ----------
+    - Mount Fuji Helmet
     - Tarobo Kanemitsu & Rapier (dual swords)
 
 Hirano Nagayasu (Seven Spears #5) (spear)
@@ -1016,29 +1017,31 @@ Kato Kiyomasa (Seven Spears #7) (spear)
     - Smithing Text: Tiger Of Higo's Armor
     ----------
     - Dodanuki Masakuni (sword)
-    - Tiger Of Higo's
-    - Tiger Of Higo's
+    - Tiger Of Higo's Helmet
+    - Tiger Of Higo's Cuirass
     - Tiger Of Higo's Gauntlets
-    - Tiger Of Higo's
-    - Tiger Of Higo's
+    - Tiger Of Higo's Waistguard
+    - Tiger Of Higo's Greaves
     - Tiger Of Higo's Spear
 
 Tokichiro (dream) (boss)
     - Hidden Skill: Double-Headed Slice (dual swords)
     - Hidden Skill: Ultimate Sign Of The Cross (dual swords)
+    - Smithing Text: Demon's Maw (sword)
     - Smithing Text: Mikazuki Munechika (sword)
     - Smithing Text: Ichigo Hitofuri & Oyako Toshiro (dual swords)
     - Smithing Text: Seventh Sword Tonfa
-    - Smithing Text: Child Of The Sun's Armor
+    - Smithing Text: Frost Blossom Clawed Fists
+    - Smithing Text: Arrowsbane Armor
+    - Smithing Text: Child of the Sun's Armor
     ----------
-    - Child Of The Sun's Helmet
-    - Child Of The Sun's Cuirass
-    - Child Of The Sun's Gauntlets
-    - Child Of The Sun's Waistguard
-    - Child Of The Sun's Greaves
+    - Child of the Sun's Helmet
+    - Child of the Sun's Cuirass
+    - Child of the Sun's Gauntlets
+    - Child of the Sun's Waistguard
+    - Child of the Sun's Greaves
     - Ichigo Hitofuri & Oyako Toshiro (dual swords)
     - Mikazuki Munechika (sword)
-    - Seventh Sword Tonfa
 
 Kashin Koji (boss)
     - Smithing Text: Demon's Maw (sword)
@@ -1049,7 +1052,7 @@ Kashin Koji (boss)
     - Smithing Text: Demon God Hammer (axe)
     - Smithing Text: Slayer's Axe
     - Smithing Text: Nightstorm Kusarigama
-    - Smithing Text: Will - O' - Wisp Blade (kusarigama)
+    - Smithing Text: Will-O'-Wisp Blade (kusarigama)
     - Smithing Text: Seventh Sword Tonfa
     - Smithing Text: Echoing Thunder (hatchets)
     - Smithing Text: Raijin's Claw (switchglaive)
@@ -1058,12 +1061,13 @@ Kashin Koji (boss)
     - Smithing Text: Arrowsbane Armor
     - Smithing Text: Yoshiie's Birthright Armor
     ----------
-    -
+    - Righteous Jasper
 
 William (boss)
     - Smithing Text: Demon's Maw (sword)
     - Smithing Text: Heshikiri Hasabe (sword)
     - Smithing Text: Juzumaru Tsunetsugu (sword)
+    - Smithing Text: Mikazuki Munechika (sword)
     - Smithing Text: Onimaru Kunitsuna (sword)
     - Smithing Text: Big Dipper Blade & Heishishorin-Ken (dual swords)
     - Smithing Text: Candlestick Slicer & Rigid Rapier (dual swords)
@@ -1076,7 +1080,7 @@ William (boss)
     - Smithing Text: Slayer's Axe
     - Smithing Text: Earthfall Kusarigama
     - Smithing Text: Nightstorm Kusarigama
-    - Smithing Text: Will - O' - Wisp Blade (kusarigama)
+    - Smithing Text: Will-O'-Wisp Blade (kusarigama)
     - Smithing Text: Firefly Blade (odachi)
     - Smithing Text: Seventh Sword Tonfa
     - Smithing Text: Vajra Tonfa
