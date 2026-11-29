@@ -44,6 +44,7 @@ Global Item Drop Pool
     - Hand Cannon Ammunition
     - Explosive Rounds
 
+    - Elixir
     - Divine Rice ???
 
 
@@ -88,7 +89,6 @@ Gaki / Gaki (big)
     - Antidote
     - Antiparalytic Needle
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Shrapnel Bomb
     - Stone
@@ -98,7 +98,6 @@ Human / Human (big)
     -
     ----------
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Righteous Jasper
     - Salt
@@ -111,7 +110,6 @@ Enki
     - Enki Pelt
     ----------
     - Divine Rice
-    - Elixir
     - Lantern Plant Fruit
 
 Yoki / Blue Yoki
@@ -120,7 +118,6 @@ Yoki / Blue Yoki
     - Demon's Horn
     ----------
     - Divine Rice
-    - Elixir
 
 Gozuki (boss)
     - Gozuki Soul Core
@@ -147,7 +144,6 @@ Sohaya Warrior
     - Sohaya Warrior Revenant: Broken Comb (Immovable)
     ----------
     - Divine Rice
-    - Elixir
     - Glue
     - Gunpowder Bomb
     - Righteous Jasper
@@ -169,7 +165,6 @@ Ippon-Datara
     - Hiragumo Fragment II (Scattered Fragments)
     ----------
     - Divine Rice
-    - Elixir
     - Ippon-Datara's Hammer (axe)
     - Ippon-Datara's Odachi
     - Stone
@@ -180,7 +175,6 @@ Dweller / Dweller (big)
     ----------
     - Antidote
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Shrapnel Bomb
     - Stone
@@ -218,7 +212,6 @@ Kappa
     - Kappa Shell
     ----------
     - Daion-Jin's Sake
-    - Elixir
     - Sacred Ash
     - Summoner's Candle
     - Hundred Night Incense
@@ -228,7 +221,6 @@ Nurikabe
     - Nurikabe Fragment
     ----------
     - Divine Rice
-    - Elixir
     - Stone
     - Whetstone
 
@@ -281,7 +273,6 @@ Aberrant Soldier
     - Aberrant Spirit Stone
     ----------
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Shrapnel Bomb
     - Small Spirit Stone
@@ -293,7 +284,6 @@ One-Eyed Imp
     - One-Eyed Imp's Clogs
     ----------
     - Divine Rice
-    - Elixir
     - Stone
 
 One-Eyed Oni
@@ -302,7 +292,6 @@ One-Eyed Oni
     ----------
     - Divine Branch
     - Divine Rice
-    - Elixir
     - Stone
     - Yokai Incense
 
@@ -312,7 +301,6 @@ Snowclops
     ----------
     - Divine Branch
     - Divine Rice
-    - Elixir
     - Stone
     - Yokai Incense
 
@@ -322,14 +310,12 @@ Karasu Tengu
     - Karasu Tengu Feather
     - Tengu's Fan
     ----------
-    - Elixir
     - Lantern Plant Fruit
 
 Ninja
     -
     ----------
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Shinobi Box
 
@@ -347,7 +333,6 @@ Nure-Onna
     - Antidote
     - Antiparalytic Needle
     - Divine Rice
-    - Elixir
 
 Toxic Slime
     - Toxic Slime Soul Core
@@ -355,7 +340,6 @@ Toxic Slime
     ----------
     - Antidote
     - Divine Rice
-    - Elixir
 
 Snake Statue
     - Antidote
@@ -369,7 +353,6 @@ Yatsu-no-Kami (boss)
     ----------
     - Antidote
     - Divine Rice
-    - Elixir
     - Shinto Priest's
     - Shinto Priest's Hunting Garb
     - Shinto Priest's Sleeves
@@ -380,7 +363,7 @@ Lesser Umi-Bozu
     - Lesser Umi-Bozu Soul Core
     - Lesser Umi-Bozu's Eyestone
     ----------
-    - Elixir
+    -
 
 Wheelmonk
     - Wheelmonk Soul Core
@@ -388,7 +371,6 @@ Wheelmonk
     ----------
     - Divine Branch
     - Divine Rice
-    - Elixir
 
 Yamanba
     - Smithing Text: Yamanba's Knives (dual swords)
@@ -428,7 +410,7 @@ Okabe Motonobu
 Okabe Masatsuna
     -
     ----------
-    - Elixir
+    -
 
 Karakasa Umbrella
     - Karakasa Umbrella Soul Core
@@ -449,7 +431,6 @@ Waira
     - Waira Claw
     ----------
     - Divine Rice
-    - Elixir
 
 Kamaitachi (boss)
     - Smithing Text: Weathered Bone & Bleached Twig (dual swords)
@@ -479,7 +460,6 @@ Koroka
     - Hiragumo Fragment IV (Scattered Fragments)
     ----------
     - Koroka Spear
-    - Elixir
 
 Rokurokubi
     - Rokurokubi Soul Core
@@ -487,7 +467,6 @@ Rokurokubi
     ----------
     - Antidote
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Shrapnel Bomb
 
@@ -548,7 +527,6 @@ Hachisuka Koroku (boss)
 Revenants
     -
     ----------
-    - Elixir
     - Ochoko Cup
     - Sacred Water
 
@@ -561,7 +539,7 @@ Mitsume Yazura
     - Petrified Eye
     - Hiragumo Fragment I (Scattered Fragments)
     ----------
-    - Elixir
+    -
 
 Tatarimokke (boss)
     - Smithing Text: Torch Spear
@@ -606,7 +584,6 @@ Namahage
     - Bloodstained Blade
     - Divine Rice
     - Dual Bloodstained Cleavers
-    - Elixir
 
 Magara Naotaka (boss)
     - Hidden Skill: Swirling Snow (odachi)
@@ -642,7 +619,6 @@ Honda Tadakatsu (boss)
 Spider (small / medium / big)
     - Web Netting
     ----------
-    - Elixir
     - Gunpowder Bomb
     - Sacred Ash
 
@@ -653,7 +629,7 @@ Tesso
     - Dung Ball
     - Noble Dung Ball
     ----------
-    - Elixir
+    -
 
 Azai Nagamasa (boss)
     - Hidden Skill: True And Through (sword)
@@ -677,7 +653,7 @@ Ubume
     - Baby Stone Fragment
     - Back Room Key (Song of the Yokai)
     ----------
-    - Elixir
+    -
 
 Oda Nobunaga (boss)
     - Smithing Text: Jikkyu Mitsutada (sword)
@@ -708,17 +684,15 @@ Saika Clan
     -
     ----------
     - Divine Rice
-    - Elixir
     - Gunpowder Bomb
     - Tanegashima Matchlock
 
 Muni (saika warrior) (kusarigama)
     -
     ----------
-    - Elixir
-    -
-    -
+    - Saika Clan
     - Saika Clan Cuirass
+    - Saika Clan
     - Saika Clan Waistguard
     - Saika Clan Greaves
 
@@ -727,13 +701,11 @@ Onyudo
     - Writhing Tongue
     - Kagatsuchi's Magatama (The Burning Sky)
     ----------
-    - Elixir
     - Yokai Incense
 
 Shimotsuma Rairen (saika warrior) (spear)
     -
     ----------
-    - Elixir
     - Gunpowder Bomb
     - Imperial Monk's Hood
     - Imperial Monk's Cuirass
@@ -779,7 +751,6 @@ Onmyo Mage
     - Smithing Text: Black Fox Mask
     - Smithing Text: White Fox Mask
     ----------
-    - Elixir
     -
 
 Kasha (boss)
@@ -910,7 +881,6 @@ Magatsu Warrior
     - Magatsu Warrior Soul Core
     - Rusty Key (The High-Spirited Demon)
     ----------
-    - Elixir
     -
 
 Daidara Bocchi (boss)
@@ -1010,13 +980,11 @@ Katagiri Katsumoto (Seven Spears #1) (spear)
     - Smithing Text: Black Bear Fur Helmet
     ----------
     - Black Bear Fur Helmet
-    - Elixir
 
 Fukushima Masanori (Seven Spears #2) (spear)
     - Smithing Text: Hinomotogo (spear)
     - Smithing Text: Ichi-no-Tani Kabuto (helmet)
     ----------
-    - Elixir
     - Hinomotogo (spear)
     - Ichi-no-Tani Kabuto (helmet)
 
@@ -1024,24 +992,21 @@ Kasuya Takenori (Seven Spears #3) (spear)
     - Smithing Text: Tarobo Kanemitsu & Rapier (dual swords)
     - Smithing Text: Mount Fuji Helmet
     ----------
-    - Elixir
     - Uchiko Powder
 
 Kato Yoshiaki (Seven Spears #4) (dual swords)
     -
     ----------
-    - Elixir
     - Tarobo Kanemitsu & Rapier (dual swords)
 
 Hirano Nagayasu (Seven Spears #5) (spear)
     -
     ----------
-    - Elixir
+    -
 
 Wakisaka Yasuharu (Seven Spears #6) (spear)
     - Smithing Text: Linked Ring Helmet
     ----------
-    - Elixir
     - Linked Ring Helmet
     - Uchiko Powder
 
