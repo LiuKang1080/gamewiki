@@ -233,7 +233,9 @@ Skeleton Warrior / Skeleton Warrior (big)
 
 Enenra (boss)
     - Smithing Text: Onimaru Kunitsuna (sword)
+    - Smithing Text: Bonepile Spear
     - Smithing Text: Firefly Blade (odachi)
+    - Smithing Text: Barbarian's Hatchets
     - Smithing Text: Enenra Mask
     - Smithing Text: Eccentric's Armor
     - Enenra Soul Core
@@ -346,18 +348,18 @@ Snake Statue
     - Small Spirit Stone
 
 Yatsu-no-Kami (boss)
-    - Smithing Text: Shinto Priest's Clothes
+    - Smithing Text: Shinto Priest's Vestments
     - Smithing Text: Shrine Maiden
     - Yatsu-no-Kami Soul Core
     - Bladed Horn
     ----------
     - Antidote
     - Divine Rice
-    - Shinto Priest's
+    - Shinto Priest's Headgear
     - Shinto Priest's Hunting Garb
     - Shinto Priest's Sleeves
     - Shinto Priest's Hakama
-    - Shinto Priest's
+    - Shinto Priest's Shoes
 
 Lesser Umi-Bozu
     - Lesser Umi-Bozu Soul Core
@@ -517,12 +519,12 @@ Hachisuka Koroku (boss)
     - Smithing Text: Kawanami Clan Armor
     ----------
     - Divine Rice
+    - Kawanami Kusarigama
     - Kawanami Clan Plated Headband
     - Kawanami Clan Vest
     - Kawanami Clan Gauntlets
     - Kawanami Clan Waistguard
     - Kawanami Clan Greaves
-    - Kawanami Kusarigama
 
 Revenants
     -
@@ -555,35 +557,35 @@ Obsidian Samurai (boss)
     - Smithing Text: Obsidian Armor
     - Foreign Necklace (A Formal Match)
     ----------
+    - Starcutter Sword
     - Gozutenno's Axe
-    - Lumicite Shard
     - Obsidian Helmet
     - Obsidian Cuirass
     - Obsidian Gauntlets
     - Obsidian Waistguard
     - Obsidian Greaves
-    - Starcutter Sword
+    - Lumicite Shard
 
 Magara Takamoto (odachi)
     - Mortal Soul Core
     ----------
+    - Jiro Tachi (odachi)
     - Divine Rice
-    - Jiro Tachi
 
 Magara Naosumi (odachi)
     - Mortal Soul Core
     ----------
+    - Jiro Tachi (odachi)
     - Divine Rice
-    - Jiro Tachi
 
 Namahage
     - Smithing Text: Dual Bloodstained Cleavers (dual swords)
     - Smithing Text: Bloodstained Blade (odachi)
     - Namahage Soul Core
     ----------
-    - Bloodstained Blade
+    - Dual Bloodstained Cleavers (dual swords)
+    - Bloodstained Blade (odachi)
     - Divine Rice
-    - Dual Bloodstained Cleavers
 
 Magara Naotaka (boss)
     - Hidden Skill: Swirling Snow (odachi)
@@ -593,9 +595,9 @@ Magara Naotaka (boss)
     - Smithing Text: Double-Headed Snake Tonfa
     - Mortal Soul Core
     ----------
+    - Taro Tachi (odachi)
     - Lumicite Shard
     - Lumicite Crystal
-    - Taro Tachi (odachi)
 
 Flying Bolt
     - Flying Bolt Soul Core
@@ -690,9 +692,9 @@ Saika Clan
 Muni (saika warrior) (kusarigama)
     -
     ----------
-    - Saika Clan
+    - Saika Clan Hat
     - Saika Clan Cuirass
-    - Saika Clan
+    - Saika Clan Gauntlets
     - Saika Clan Waistguard
     - Saika Clan Greaves
 
@@ -741,9 +743,9 @@ Kosuzume (saika warrior) (kusarigama)
 Hotaru (saika warrior) (dual swords)
     -
     ----------
-    -
-    -
+    - Saika Clan Hat
     - Saika Clan Cuirass
+    - Saika Clan Gauntlets
     - Saika Clan Waistguard
     - Saika Clan Greaves
 
@@ -765,19 +767,19 @@ Kasha (boss)
     - Righteous Jasper
 
 Ryomen Sukuna (boss)
-    - Smithing Text: Diehard's Armor
     - Smithing Text: Hikoemon Ichimonji (sword)
+    - Smithing Text: Ryomen Sukuna's Sword
     - Smithing Text: Red Demon Spear
     - Smithing Text: Ryomen Sukuna's Axe
-    - Smithing Text: Ryomen Sukuna's Sword
     - Smithing Text: Ryomen Sukuna's Bow
+    - Smithing Text: Diehard's Armor
     - Ryomen Sukuna Soul Core
     - Wheel of Ice and Fire
     - Handmade Doll (Restoring Harmony)
     ----------
-    - Righteous Jasper
-    - Ryomen Sukuna's Bow
     - Ryomen Sukuna's Sword
+    - Ryomen Sukuna's Bow
+    - Righteous Jasper
 
 Matsunaga Hisahide (boss)
     - Smithing Text: Fudo Kuniyuki & Yagen Toshiro (dual swords)
@@ -812,13 +814,13 @@ Oni Shibata Katsuie (boss)
     - Smithing Text: Urn Splitter Hatchets
     - Smithing Text: Oni Shibata's Armor
     ----------
+    - Smirkwiper (sword)
+    - Urn Splitter Hatchets
     - Oni Shibata's Helmet
     - Oni Shibata's Cuirass
     - Oni Shibata's Gauntlets
     - Oni Shibata's Waistguard
     - Oni Shibata's Greaves
-    - Smirkwiper (sword)
-    - Urn Splitter Hatchets
 
 Mysterious Samurai (Akechi Mitsuhide)
     -
@@ -863,13 +865,13 @@ Tokichiro (boss)
     - Smithing Text: Kingo's Armor
     - Smithing Text: Merchant's Attire
     ----------
+    - Ogo & Nagamei Masamune (dual swords)
+    - Tokichiro's Gourd (accessory)
     - Golden Gourd Plated Headband
     - Golden Gourd Cuirass
     - Golden Gourd Gauntlets
     - Golden Gourd Waistguard
     - Golden Gourd Greaves
-    - Ogo & Nagamei Masamune (dual swords)
-    - Tokichiro's Gourd (accessory)
 
 Red Kappa
     - Smithing Text: Red Kappa Helmet
@@ -908,10 +910,10 @@ Daidara Bocchi (boss)
 Sengoku Hidehisa (odachi)
     -
     ----------
-    - Yoriki
+    - Yoriki Helmet
     - Yoriki Cuirass
     - Yoriki Gauntlets
-    - Yoriki
+    - Yoriki Waistguard
     - Yoriki Greaves
 
 Yamanaka Shikanosuke (sword)
@@ -969,12 +971,12 @@ Lady Osakabe (boss)
 Maeda Keiji (boss)
     -
     ----------
+    - Vermillion Spear
     - Eccentric Helmet
     - Eccentric Cuirass
     - Eccentric Gauntlets
     - Eccentric Waistguard
     - Eccentric Greaves
-    - Vermillion Spear
 
 Katagiri Katsumoto (Seven Spears #1) (spear)
     - Smithing Text: Black Bear Fur Helmet
@@ -1017,12 +1019,12 @@ Kato Kiyomasa (Seven Spears #7) (spear)
     - Smithing Text: Tiger Of Higo's Armor
     ----------
     - Dodanuki Masakuni (sword)
+    - Tiger Of Higo's Spear
     - Tiger Of Higo's Helmet
     - Tiger Of Higo's Cuirass
     - Tiger Of Higo's Gauntlets
     - Tiger Of Higo's Waistguard
     - Tiger Of Higo's Greaves
-    - Tiger Of Higo's Spear
 
 Tokichiro (dream) (boss)
     - Hidden Skill: Double-Headed Slice (dual swords)
@@ -1035,13 +1037,13 @@ Tokichiro (dream) (boss)
     - Smithing Text: Arrowsbane Armor
     - Smithing Text: Child of the Sun's Armor
     ----------
+    - Mikazuki Munechika (sword)
+    - Ichigo Hitofuri & Oyako Toshiro (dual swords)
     - Child of the Sun's Helmet
     - Child of the Sun's Cuirass
     - Child of the Sun's Gauntlets
     - Child of the Sun's Waistguard
     - Child of the Sun's Greaves
-    - Ichigo Hitofuri & Oyako Toshiro (dual swords)
-    - Mikazuki Munechika (sword)
 
 Kashin Koji (boss)
     - Smithing Text: Demon's Maw (sword)
@@ -1098,7 +1100,6 @@ William (boss)
     - Smithing Text: Yoshiie's Birthright Armor
     - Smithing Text: Youngblood's Armor
     ----------
-    - Youngblood
     - Youngblood Cuirass
     - Youngblood Gauntlets
     - Youngblood Waistguard
