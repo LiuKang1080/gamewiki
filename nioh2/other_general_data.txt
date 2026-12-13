@@ -468,5 +468,11 @@ Sudama(big) Info:
     - Any ethereal piece + helmet will return that piece with all same stats and re-roll the grace to Sukunahikona's Grace.
     - Any ethereal piece + fists will return that piece with all same stats and re-roll the grace to Tajikarao's Grace.
 
+Total Number of Hairlocks:
+    - [credis: Heather Princess] Total number of hairlocks: 257
+    - Samurai hairlocks:
+    - Ninjustu hairlocks:
+    - Onmyo Mage hairlocks:
+
 [Credits]:
     - Fluffi, Uteh
