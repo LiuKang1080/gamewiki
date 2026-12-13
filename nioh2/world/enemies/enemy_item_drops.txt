@@ -508,7 +508,7 @@ Saito Yoshitatsu (boss)
 
 Shibata Katsuie (boss)
     - Smithing Text: Smirkwiper (sword)
-    - Smithing Text: Urn Splitter Hatchets (hatchets)
+    - Smithing Text: Urn Splitter Hatchets
     ----------
     - Urn Splitter Hatchets
 
