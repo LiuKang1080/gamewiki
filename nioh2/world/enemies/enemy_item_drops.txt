@@ -527,7 +527,7 @@ Hachisuka Koroku (boss)
     - Kawanami Clan Greaves
 
 Revenants
-    -
+    - Smithing Text: Jiro Tachi (odachi) (The Brother's Blade)
     ----------
     - Ochoko Cup
     - Sacred Water
@@ -638,6 +638,7 @@ Azai Nagamasa (boss)
     - Smithing Text: Azai Ichimonji (sword)
     - Smithing Text: Sohaya Tsurugi (sword)
     - Smithing Text: Tobikura Kusarigama
+    - Smithing Text: Double-Headed Snake Tonfa
     - Smithing Text: Greater Good Armor
     - Smithing Text: Kohoku Master's Armor
     ----------
@@ -796,7 +797,7 @@ Maeda Toshiie (boss)
     - Hidden Skill: Bracing Breeze (spear)
     - Hidden Skill: Triple Threat (spear)
     - Smithing Text: Odenta Mitsuyo (sword)
-    - Smithing Text: Mataza's Long Spear (spear)
+    - Smithing Text: Mataza's Long Spear
     - Smithing Text: Mataza's Armor
     - Kitanosho Keep Key (Ruin Draws Near)
     ----------
