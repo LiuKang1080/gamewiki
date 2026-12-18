@@ -5,7 +5,7 @@ Anima Stats
     - [DONE] Anima Bonus (Critical Amrita)
     - [DONE] Anima Bonus (Unscathed Amrita)
     - [DONE] Anima Bonus (Elemental Attack)
-    - Anima Bonus (Unscathed Enemy)
+    - [DONE] Anima Bonus (Unscathed Enemy) [doesn't exist]
     - [DONE] Anima Bonus (Scorched Enemy)
     - [DONE] Anima Bonus (Saturated Enemy)
     - [DONE] Anima Bonus (Electrified Enemy)
@@ -169,7 +169,7 @@ No Conflict Stats
     - [DONE] Yokai Ability Charge (Yokai Shift)
     - [DONE] Melee Damage (Awakened Weapon)
     - [DONE] Ki Damage (Awakened Weapon)
-    - Level Inheritance
+    - [DONE] Level Inheritance (Soul Fusion)
     - [DONE] Rarity Inheritance (Soul Fusion)
     - [DONE] Break [Innate Stat / Cannot Be Rolled]
     - [DONE] Block [Innate Stat / Cannot Be Rolled]
@@ -216,7 +216,3 @@ No Conflict Stats
     - [DONE] Corrupted Accumulation (Enemy) [Innate Stat / Cannot Be Rolled]
     - [DONE] Increased Defense (Winded Enemy) [Innate Stat / Cannot Be Rolled]
     - [DONE] Anima Charge (Awakened Weapon) [Innate Stat / Cannot Be Rolled]
-
-
---------------------
-Current Soul Core: First Kamaitachi in the Storehouse
