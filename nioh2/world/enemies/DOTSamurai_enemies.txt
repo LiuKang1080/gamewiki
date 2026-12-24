@@ -834,7 +834,7 @@ The Mysterious One Night Castle (Main Mission)
     - Kamaitachi (boss) (first time)
 
 ==========
-The Sunomata Yokai Hunt (Main Mission)
+The Sunomata Yokai Hunt (Sub Mission)
 ==========
     - Quest Giver: Hachisuka Koroku
     - Characters:
